@@ -34,14 +34,13 @@ pip install -r requirements.txt
 
 **2. Configure your credentials:**
 
-Create a `.env` file in the project root:
-
-```
-INSTAGRAM_USER_ID=your_instagram_business_account_id
-META_ACCESS_TOKEN=your_long_lived_access_token
+```bash
+cp .env.example .env
 ```
 
-> Long-lived tokens expire after 60 days. You'll need to refresh the token manually when it expires.
+Fill in each value in `.env`. See `.env.example` for the full list of required variables.
+
+> Long-lived tokens expire after 60 days. The script auto-refreshes the token on each run.
 
 **3. Verify assets are in place:**
 
